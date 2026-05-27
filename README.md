@@ -12,7 +12,7 @@ Follow these steps to get the app running locally in under 2 minutes.
 
 ### 1. Clone & Install
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/OmSelkar/she-can-foundation.git
 cd she-can-foundation
 npm install
 ```
@@ -20,7 +20,7 @@ npm install
 Copy the example environment file to create your local .env:
 
 ```bash
-cp .env.example .env
+.env.example -> .env
 ```
 
 ### 3. Start the Database
@@ -41,5 +41,5 @@ npx prisma db push
 npm run dev
 Open http://localhost:3000 to view the form.
 
-Open http://localhost:3000/admin-secret-url to view the admin panel (Password is in your .env file).
+Open http://localhost:3000/admin-secret to view the admin panel (Password is in your .env file).
 ```
